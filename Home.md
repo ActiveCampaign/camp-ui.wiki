@@ -1,1 +1,1 @@
-Welcome to the camp-ui wiki!
+Welcome to the Camp UI wiki!
